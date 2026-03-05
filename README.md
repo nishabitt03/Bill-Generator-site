@@ -16,7 +16,7 @@ A simple and user-friendly web application for generating restaurant bills. Perf
 
 ## Live Demo
 
-You can try the application here: [https://manu-bitt.github.io/restaurant-bill-generator/](https://manu-bitt.github.io/restaurant-bill-generator/)
+You can try the application here: [https://billgeneratorsite.vercel.app/](https://billgeneratorsite.vercel.app/)
 
 ## Usage
 
